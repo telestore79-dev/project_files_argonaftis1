@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://e-argonaftis.com/sitemap.xml
+
+# Block private areas
+Disallow: /api/
+Disallow: /admin/
+Disallow: /shipowner/
+Disallow: /dashboard/
+
+# Allow public pages
+Allow: /
+Allow: /agency-login
+
+# Crawl delay
+Crawl-delay: 1

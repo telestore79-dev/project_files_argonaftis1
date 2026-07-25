@@ -1,0 +1,62 @@
+/agency-login:1 Refused to load the script 'https://replit.com/public/js/replit-dev-banner.js' because it violates the following Content Security Policy directive: "script-src 'self' 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback.
+
+chunk-RPCDYKBN.js?v=396170b2:21551 Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+/api/auth/user:1 
+            
+            
+           Failed to load resource: the server responded with a status of 401 (Unauthorized)
+new-booking.tsx:135 Uncaught ReferenceError: Cannot access 'selectedDestination' before initialization
+    at NewBooking (new-booking.tsx:135:61)
+    at renderWithHooks (chunk-RPCDYKBN.js?v=396170b2:11548:26)
+    at mountIndeterminateComponent (chunk-RPCDYKBN.js?v=396170b2:14926:21)
+    at beginWork (chunk-RPCDYKBN.js?v=396170b2:15914:22)
+    at HTMLUnknownElement.callCallback2 (chunk-RPCDYKBN.js?v=396170b2:3674:22)
+    at Object.invokeGuardedCallbackDev (chunk-RPCDYKBN.js?v=396170b2:3699:24)
+    at invokeGuardedCallback (chunk-RPCDYKBN.js?v=396170b2:3733:39)
+    at beginWork$1 (chunk-RPCDYKBN.js?v=396170b2:19765:15)
+    at performUnitOfWork (chunk-RPCDYKBN.js?v=396170b2:19198:20)
+    at workLoopSync (chunk-RPCDYKBN.js?v=396170b2:19137:13)
+new-booking.tsx:135 Uncaught ReferenceError: Cannot access 'selectedDestination' before initialization
+    at NewBooking (new-booking.tsx:135:61)
+    at renderWithHooks (chunk-RPCDYKBN.js?v=396170b2:11548:26)
+    at mountIndeterminateComponent (chunk-RPCDYKBN.js?v=396170b2:14926:21)
+    at beginWork (chunk-RPCDYKBN.js?v=396170b2:15914:22)
+    at HTMLUnknownElement.callCallback2 (chunk-RPCDYKBN.js?v=396170b2:3674:22)
+    at Object.invokeGuardedCallbackDev (chunk-RPCDYKBN.js?v=396170b2:3699:24)
+    at invokeGuardedCallback (chunk-RPCDYKBN.js?v=396170b2:3733:39)
+    at beginWork$1 (chunk-RPCDYKBN.js?v=396170b2:19765:15)
+    at performUnitOfWork (chunk-RPCDYKBN.js?v=396170b2:19198:20)
+    at workLoopSync (chunk-RPCDYKBN.js?v=396170b2:19137:13)
+chunk-RPCDYKBN.js?v=396170b2:14032 The above error occurred in the <NewBooking> component:
+
+    at NewBooking (https://571b1973-4592-44af-af9b-9db4879affbc-00-rmmbbkpurjgv.worf.replit.dev/src/pages/dashboard/new-booking.tsx:64:21)
+    at Route (https://571b1973-4592-44af-af9b-9db4879affbc-00-rmmbbkpurjgv.worf.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=396170b2:323:16)
+    at Switch (https://571b1973-4592-44af-af9b-9db4879affbc-00-rmmbbkpurjgv.worf.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=396170b2:379:17)
+    at div
+    at main
+    at div
+    at Dashboard (https://571b1973-4592-44af-af9b-9db4879affbc-00-rmmbbkpurjgv.worf.replit.dev/src/pages/dashboard/index.tsx:30:42)
+    at Route (https://571b1973-4592-44af-af9b-9db4879affbc-00-rmmbbkpurjgv.worf.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=396170b2:323:16)
+    at Switch (https://571b1973-4592-44af-af9b-9db4879affbc-00-rmmbbkpurjgv.worf.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=396170b2:379:17)
+    at Router
+    at Provider (https://571b1973-4592-44af-af9b-9db4879affbc-00-rmmbbkpurjgv.worf.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-OXZDJRWN.js?v=396170b2:38:15)
+    at TooltipProvider (https://571b1973-4592-44af-af9b-9db4879affbc-00-rmmbbkpurjgv.worf.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=396170b2:62:5)
+    at QueryClientProvider (https://571b1973-4592-44af-af9b-9db4879affbc-00-rmmbbkpurjgv.worf.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=396170b2:2805:3)
+    at App
+    at V (https://571b1973-4592-44af-af9b-9db4879affbc-00-rmmbbkpurjgv.worf.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/next-themes.js?v=396170b2:44:25)
+    at J (https://571b1973-4592-44af-af9b-9db4879affbc-00-rmmbbkpurjgv.worf.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/next-themes.js?v=396170b2:42:18)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+logCapturedError @ chunk-RPCDYKBN.js?v=396170b2:14032
+chunk-RPCDYKBN.js?v=396170b2:9129 Uncaught ReferenceError: Cannot access 'selectedDestination' before initialization
+    at NewBooking (new-booking.tsx:135:61)
+    at renderWithHooks (chunk-RPCDYKBN.js?v=396170b2:11548:26)
+    at mountIndeterminateComponent (chunk-RPCDYKBN.js?v=396170b2:14926:21)
+    at beginWork (chunk-RPCDYKBN.js?v=396170b2:15914:22)
+    at beginWork$1 (chunk-RPCDYKBN.js?v=396170b2:19753:22)
+    at performUnitOfWork (chunk-RPCDYKBN.js?v=396170b2:19198:20)
+    at workLoopSync (chunk-RPCDYKBN.js?v=396170b2:19137:13)
+    at renderRootSync (chunk-RPCDYKBN.js?v=396170b2:19116:15)
+    at recoverFromConcurrentError (chunk-RPCDYKBN.js?v=396170b2:18736:28)
+    at performSyncWorkOnRoot (chunk-RPCDYKBN.js?v=396170b2:18879:28)

@@ -1,0 +1,208 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 33% 98%;
+  --foreground: 220 14.3% 15.1%;
+  --muted: 60 4.8% 95.9%;
+  --muted-foreground: 25 5.3% 44.7%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 220 14.3% 15.1%;
+  --card: 0 0% 100%;
+  --card-foreground: 220 14.3% 15.1%;
+  --border: 220 13% 91%;
+  --input: 220 13% 91%;
+  --primary: 210 90% 42%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 180 80% 30%;
+  --secondary-foreground: 180 10% 98%;
+  --accent: 30 80% 50%;
+  --accent-foreground: 30 10% 98%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 98%;
+  --success: 120 60.2% 35.2%;
+  --success-foreground: 120 0% 98%;
+  --warning: 40 84.2% 50.2%;
+  --warning-foreground: 40 10% 98%;
+  --info: 200 84.2% 40.2%;
+  --info-foreground: 200 0% 98%;
+  --ring: 210 90% 42%;
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: 224 71% 4%;
+  --foreground: 213 31% 91%;
+  --muted: 223 47% 11%;
+  --muted-foreground: 215.4 16.3% 56.9%;
+  --popover: 224 71% 4%;
+  --popover-foreground: 215 20.2% 65.1%;
+  --card: 224 71% 4%;
+  --card-foreground: 213 31% 91%;
+  --border: 216 34% 17%;
+  --input: 216 34% 17%;
+  --primary: 210 90% 42%;
+  --primary-foreground: 222.2 47.4% 1.2%;
+  --secondary: 180 80% 30%;
+  --secondary-foreground: 210 40% 98%;
+  --accent: 30 80% 50%;
+  --accent-foreground: 30 10% 98%;
+  --destructive: 0 63% 31%;
+  --destructive-foreground: 210 40% 98%;
+  --success: 120 60.2% 35.2%;
+  --success-foreground: 210 40% 98%;
+  --warning: 40 84.2% 50.2%;
+  --warning-foreground: 40 10% 98%;
+  --info: 200 84.2% 40.2%;
+  --info-foreground: 200 0% 98%;
+  --ring: 216 34% 17%;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+.calendar-day {
+  width: 40px;
+  height: 40px;
+}
+
+.calendar-day.available {
+  @apply cursor-pointer hover:bg-muted;
+}
+
+.calendar-day.unavailable {
+  @apply cursor-not-allowed opacity-50;
+}
+
+.calendar-day.selected {
+  @apply bg-primary text-primary-foreground;
+}
+
+.tab-active {
+  @apply border-b-2 border-primary text-primary font-medium;
+}
+
+.passenger-count-badge {
+  @apply absolute -top-2 -right-2 w-5 h-5 rounded-full bg-primary text-primary-foreground text-xs flex items-center justify-center;
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.highlight-new {
+  animation: highlightNew 1.5s ease;
+  box-shadow: 0 0 0 2px theme('colors.primary.DEFAULT');
+}
+
+@keyframes highlightNew {
+  0% { transform: translateY(5px); box-shadow: 0 0 0 2px theme('colors.primary.DEFAULT'); }
+  50% { transform: translateY(0); box-shadow: 0 0 10px 2px theme('colors.primary.DEFAULT'); }
+  100% { transform: translateY(0); box-shadow: 0 0 0 2px theme('colors.primary.DEFAULT'); }
+}
+
+/* Κανόνες εκτύπωσης για τα εισιτήρια και τις κάρτες επιβίβασης */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  
+  .print-container, 
+  .print-container * {
+    visibility: visible;
+  }
+  
+  .print-container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    page-break-inside: avoid !important;
+    page-break-after: always !important;
+    break-inside: avoid !important;
+  }
+  
+  /* Βοηθητικές κλάσεις για την εκτύπωση */
+  .ticket-print-wrapper, 
+  .boarding-pass-wrapper {
+    page-break-inside: avoid !important;
+    page-break-after: always !important;
+    break-inside: avoid !important;
+  }
+  
+  /* Βεβαιώνουμε ότι τα εικονίδια SVG εμφανίζονται */
+  svg {
+    display: inline-block !important;
+  }
+  
+  /* Βεβαιώνουμε ότι η κατάσταση πληρωμής είναι ορατή */
+  .payment-status-badge {
+    display: inline-block !important;
+  }
+  
+  .status-text {
+    display: inline-flex !important;
+  }
+}
+
+/* Mobile-first adjustments */
+@media (max-width: 640px) {
+  .calendar-day {
+    width: 32px;
+    height: 32px;
+  }
+  
+  /* Better scrolling experience on mobile */
+  .passenger-form-card {
+    scroll-margin-top: 70px;
+  }
+  
+  /* Responsive table for mobile */
+  .mobile-booking-card {
+    margin-bottom: 1rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+  
+  .mobile-booking-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--border);
+  }
+  
+  .mobile-booking-card-body {
+    padding: 1rem;
+  }
+  
+  .mobile-booking-info-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+  }
+  
+  .mobile-booking-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--border);
+  }
+}

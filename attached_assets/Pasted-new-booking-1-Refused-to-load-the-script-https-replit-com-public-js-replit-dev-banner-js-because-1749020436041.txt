@@ -1,0 +1,656 @@
+new-booking:1 Refused to load the script 'https://replit.com/public/js/replit-dev-banner.js' because it violates the following Content Security Policy directive: "script-src 'self' 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback.
+
+ Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+/api/auth/user:1  Failed to load resource: the server responded with a status of 401 (Unauthorized)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: undefined
+ Available routes: Array(0)
+ Ticket types: Array(0)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(0)
+ Ticket types: Array(0)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(0)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(0)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ 📊 Booking data loaded: Array(0)
+ 🎫 Ticket types loaded: Array(0)
+ 🗺️ Routes loaded: Array(0)
+ 📊 Booking data loaded: Array(0)
+ 🎫 Ticket types loaded: Array(0)
+ 🗺️ Routes loaded: Array(4)
+ 📊 Booking data loaded: Array(0)
+ 🎫 Ticket types loaded: Array(0)
+ 🗺️ Routes loaded: Array(4)
+ 📊 Booking data loaded: Array(0)
+ 🎫 Ticket types loaded: Array(3)
+ 🗺️ Routes loaded: Array(4)
+ 📊 Booking data loaded: Array(15)
+ 🎫 Ticket types loaded: Array(3)
+ 🗺️ Routes loaded: Array(4)
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-974416-722
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-114684-606
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-192287-756
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-753852-512
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-695128-409
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-358875-868
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-178171-590
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-922871-449
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-793910-010
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-451670-793
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-187675-930
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-067812-956
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-704971-431
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-470748-824
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-549954-435
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 📊 Booking data loaded: Array(15)
+ 🎫 Ticket types loaded: Array(3)
+ 🗺️ Routes loaded: Array(4)
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-974416-722
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-114684-606
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-192287-756
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-753852-512
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-695128-409
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-358875-868
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-178171-590
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-922871-449
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-793910-010
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-451670-793
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-187675-930
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-067812-956
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-704971-431
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-470748-824
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-549954-435
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🧮 Calculating total for booking: ARG-974416-722
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ TicketPrintSimple Debug: Object
+ TicketPrintSimple Final Price: 99.00
+ Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+(anonymous) @ chunk-ABY5D54L.js:337
+ 📊 Booking data loaded: Array(15)
+ 🎫 Ticket types loaded: Array(3)
+ 🗺️ Routes loaded: Array(4)
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-974416-722
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-114684-606
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-192287-756
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-753852-512
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-695128-409
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-358875-868
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-178171-590
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-922871-449
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-793910-010
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-451670-793
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-187675-930
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-067812-956
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-704971-431
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-470748-824
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ 🧮 Calculating total for booking: ARG-549954-435
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🧮 Calculating total for booking: ARG-974416-722
+ 🎫 Available ticket types: Array(3)
+ 👥 Passengers: Array(1)
+ 👤 Passenger 1: Object
+ 🔍 Found ticket type for passenger 1: Object
+ 💰 Added 99€ to total
+ 💵 Final total: 99€
+ 🔍 Looking for route with ID: 22 in routes: Array(4)
+ 🎯 Found route: Object
+ TicketPrintSimple Debug: Object
+ TicketPrintSimple Final Price: 99.00
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+/api/availability-check?destination=22&date=2025-06-04:1 
+            
+            
+           Failed to load resource: the server responded with a status of 502 (Bad Gateway)
+ Error checking availability: SyntaxError: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+mutationFn @ /src/pages/dashboard/new-booking.tsx:185
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Sending booking data: {
+  "shipId": "10",
+  "destination": "22",
+  "date": "2025-06-04T21:00:00.000Z",
+  "departureTime": "08:00",
+  "paymentStatus": "reserved",
+  "passengers": [
+    {
+      "fullName": "ΠΕΤΡΟΣ ΣΤΕΦΑΝΗΣ",
+      "documentId": "4645645654",
+      "birthDate": "2025-06-05",
+      "gender": "male",
+      "nationality": "GR",
+      "ticketJourneyType": "one_way",
+      "phone": "6976646616",
+      "email": "info@data-tech.gr",
+      "ticketType": "6"
+    }
+  ]
+}
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+/api/create-booking:1 
+            
+            
+           Failed to load resource: the server responded with a status of 502 (Bad Gateway)
+ Error creating booking: SyntaxError: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+mutationFn @ /src/pages/dashboard/new-booking.tsx:239
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
+ Agency session: Object
+ Current ship ID: 10
+ Current ship: Object
+ Available routes: Array(1)
+ Ticket types: Array(1)
