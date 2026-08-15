@@ -4,7 +4,7 @@ import { motion, useScroll, useTransform, useInView } from "framer-motion";
 const palette = [
   { name: "Αιγαίο", hex: "#0B3D5C", role: "Δομή & σκιά" },
   { name: "Αλάτι", hex: "#F3EDE3", role: "Επιφάνειες" },
-  { name: "Τεαλ ανέμου", hex: "#2A6F6A", role: "Καθίσματα" },
+  { name: "Πετρόλ", hex: "#2A6F6A", role: "Καθίσματα" },
   { name: "Κρόκος", hex: "#C9892A", role: "Τονισμός" },
   { name: "Driftwood", hex: "#A89278", role: "Ξύλο deck" },
 ];
@@ -12,7 +12,7 @@ const palette = [
 const zones = [
   {
     title: "Μπαρ",
-    text: "Το shack μένει η καρδιά του χώρου — με φρέσκο ασβέστη, σταθερό πάγκο από μασίφ ξύλο και ενιαία σκαμπό σε τεαλ / άμμο.",
+    text: "Το shack μένει η καρδιά του χώρου — με φρέσκο ασβέστη, σταθερό πάγκο από μασίφ ξύλο και ενιαία σκαμπό σε πετρόλ / άμμο.",
     image: "/renovation/vorias-after-bar.png",
     alt: "Ανακαινισμένο μπαρ με ξύλινο πάγκο και σκαμπό",
   },
