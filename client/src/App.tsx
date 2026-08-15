@@ -52,10 +52,12 @@ import Routes from "@/pages/shipowner/routes";
 import TicketManagement from "@/pages/shipowner/ticket-management";
 import PendingApprovals from "@/pages/admin/PendingApprovals";
 import SubscriptionPlans from "@/pages/admin/subscription-plans";
+import Renovation from "@/pages/renovation";
 
 function Router() {
   return (
     <Switch>
+      <Route path="/renovation" component={Renovation} />
       <Route path="/" component={PlatformShowcase} />
       <Route path="/dashboard" component={Dashboard} />
       <Route path="/dashboard/:tab" component={Dashboard} />
