@@ -52,10 +52,13 @@ import Routes from "@/pages/shipowner/routes";
 import TicketManagement from "@/pages/shipowner/ticket-management";
 import PendingApprovals from "@/pages/admin/PendingApprovals";
 import SubscriptionPlans from "@/pages/admin/subscription-plans";
+import YperochoBar from "@/pages/yperocho-bar";
 
 function Router() {
   return (
     <Switch>
+      <Route path="/bar" component={YperochoBar} />
+      <Route path="/yperocho" component={YperochoBar} />
       <Route path="/" component={PlatformShowcase} />
       <Route path="/dashboard" component={Dashboard} />
       <Route path="/dashboard/:tab" component={Dashboard} />
